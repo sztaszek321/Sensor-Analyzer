@@ -2,7 +2,6 @@ import pandas as pd
 import os
 from pandas.core.dtypes.common import is_numeric_dtype, is_datetime64_dtype
 
-
 class DataValidation:
     def __init__(self, path: str):
         self.data = pd.read_csv(path, sep=";")

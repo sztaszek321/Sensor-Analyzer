@@ -4,7 +4,6 @@ from plots import *
 from buildPDF import *
 from dataGenerator import *
 
-
 class Main:
     def sensorAnalyzer(self) -> str:
         rpath = "Error"

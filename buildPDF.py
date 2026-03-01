@@ -1,5 +1,4 @@
 import os
-
 from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.lib.units import cm
 from reportlab.platypus import *

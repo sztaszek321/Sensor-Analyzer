@@ -7,7 +7,7 @@ The next stage of the program involves anomaly detection. An anomaly is defined 
 
 The program generates a plot of the signal over time, with detected anomalies clearly highlighted in a distinct manner compared to normal samples. The plot is saved as an image file and is not displayed on the screen during execution.
 
-The final output of the program is a text-based report summarizing the analysis, including the calculated statistics, the number of detected anomalies, and the percentage of samples classified as anomalous. The project is educational in nature and serves as an introduction to working with data in Python, preparing the foundation for further exploration of libraries such as Pandas and machine learning methods.
+The final output of the program is a text-based report summarizing the analysis, including the calculated statistics, the number of detected anomalies, and the percentage of samples classified as anomalous. The project is educational in nature and serves as an introduction to working with data in Python, preparing the foundation for further exploration of libraries such as Pandas, Numpy, Matplotlib and machine learning methods.
 
 #### PL:
 Projekt „Sensor Analyzer” ma na celu stworzenie prostego narzędzia do analizy danych pomiarowych z jednego czujnika procesowego. Program wczytuje dane zapisane w pliku CSV, gdzie każda próbka składa się ze znacznika czasu oraz wartości pomiaru. Na podstawie wczytanych danych wykonywana jest analiza statystyczna sygnału obejmująca obliczenie średniej, mediany, odchylenia standardowego, wartości minimalnej oraz maksymalnej.
@@ -16,4 +16,4 @@ Następnym krokiem działania programu jest wykrycie anomalii w sygnale. Anomali
 
 Program generuje wykres przedstawiający przebieg sygnału w czasie, na którym anomalie są wyraźnie oznaczone w odmienny sposób niż pozostałe próbki. Wykres zapisywany jest do pliku graficznego i nie jest wyświetlany na ekranie podczas działania programu.
 
-Ostatecznym wynikiem działania programu jest raport tekstowy zawierający podsumowanie analizy, w tym obliczone statystyki, liczbę wykrytych anomalii oraz procent próbek uznanych za anomalne. Projekt ma charakter edukacyjny i stanowi wprowadzenie do dalszej pracy z danymi, biblioteką Pandas, Numpy oraz metodami uczenia maszynowego.
+Ostatecznym wynikiem działania programu jest raport tekstowy zawierający podsumowanie analizy, w tym obliczone statystyki, liczbę wykrytych anomalii oraz procent próbek uznanych za anomalne. Projekt ma charakter edukacyjny i stanowi wprowadzenie do dalszej pracy z danymi, biblioteką Pandas, Numpy, Matplotlib oraz metodami uczenia maszynowego.
